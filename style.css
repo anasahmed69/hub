@@ -1,0 +1,698 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Barlow", sans-serif;;
+}
+
+body{
+    background-color: #FFFFFC;
+}
+
+.head{
+    height: 80px;
+}
+.navv{
+    display: none;
+}
+.main-logo{
+    margin-left: 100px;
+}
+
+.main-logo svg{
+    color: #1576D6;
+    cursor: pointer;
+}
+.offcanvas.offcanvas-start{
+    background-color: #5a5a5a;
+}
+
+.main-logo h4{
+    font-weight: 400;
+}
+
+.register{
+    margin-right: 100px;
+}
+
+.head .content .register{
+    gap: 10px;
+}
+
+.head .content .register button{
+    font-size: 15px;
+    font-weight: 500;
+    padding: 9px;
+    
+}
+.head .content .register .reg{
+    padding: 0 20px;
+    background-color: transparent;
+    color: #1576D6;
+    border: 1px solid #1576D6;
+    transition: .5s;
+}
+.head .content .register .reg:hover{
+    background-color: #1576D6;
+    color: white;
+}
+.head .content .register .sign{
+    background-color: #1576D6;
+    color: white;
+    border: none;
+    transition: .5s;
+}
+.head .content .register .sign:hover{
+    background: transparent;
+    color: #1576D6;
+}
+
+.dream-vacation{
+    height: 600px;
+    border-radius: 20px;
+    margin: 0 auto;
+    background-color: #565656;
+    
+}
+
+.dream-vacation .image{
+    height: 100%;
+    background-image: url(./images/89fa2b06f05ea716209b4ede5a3107407feb60d4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50% 10%;
+    opacity: 50%;
+    border-radius: 20px;
+    
+}
+.dream-vacation .container{
+    top: 200px;
+    left: 130px;
+    width: 80%;
+}
+.dream-vacation .container p{
+    width: 70%;
+    margin: 0 auto;
+}
+.dream-vacation .search{
+    width: 80%;
+    height: 75px;
+    bottom: -40px;
+    left: 130px;
+}
+.dream-vacation .search .box{
+    width: 20%;
+    height: 65%;
+    padding-left: 5px;
+}
+.dream-vacation .search .box .bg-secondary{
+    opacity: 50%;
+}
+.dream-vacation .search .btn{
+    background-color: #1576D6;
+    padding: 11px 45px;
+    font-weight: 500;
+}
+
+.dream-vacation .search .box p{
+    font-size: 16px;
+}
+
+.dream-vacation .bg-warning{
+    height: 50px;
+    margin-top: 80px;
+}
+.choose-us{
+    height: 400px;
+    margin-top: 200px;
+}
+.choose-us .container .boxes .box{
+    width: 280px;
+    height: 230px;
+}
+.country{
+    height: 400px;
+}
+.country .container .boxes .box-img-1{
+    width: 295px;
+    height: 220px;
+    background-image: url(./images/69dff285a7422c6a633bfef99d433a171722b018.jpg);
+    background-size: cover;
+    
+}
+.country .container .boxes .box-img-2{
+    width: 295px;
+    height: 220px;
+    background-image: url(./images/dd3d907b22070dc6b56b6e07bed3823c37b89f30.jpg);
+    background-size: cover;
+    
+}
+.country .container .boxes .box-img-3{
+    width: 295px;
+    height: 220px;
+    background-image: url(./images/1046e3f152d5c751ccabb0e28e46ddd3404a7b92.jpg);
+    background-size: cover;
+    
+}
+.country .container .boxes .box-img-4{
+    width: 295px;
+    height: 220px;
+    background-image: url(./images/7982f510f73630bd7cb4fcd79d670100bd5cead7.jpg);
+    background-size: cover;
+    
+}
+.next-trip{
+    height: 400px;
+    margin-top: 70px;
+}
+.next-trip .container .boxes .box .box-img-1{
+    width: 400px;
+    height: 280px;
+    background-image: url(./images/89fa2b06f05ea716209b4ede5a3107407feb60d4.jpg);
+    background-size: cover;
+    opacity: 80%;
+}
+.next-trip .container .boxes .box .box-img-2{
+    width: 400px;
+    height: 280px;
+    background-image: url(./images/63907bbfe1389fbfd0626d0dbbf233f324dc4d3c.jpg);
+    background-size: cover;
+    opacity: 80%;
+}
+.next-trip .container .boxes .box .box-img-3{
+    width: 400px;
+    height: 280px;
+    background-image: url(./images/5792a4d6add7dcaab1b06c4f605d4b8c5d5a707f.jpg);
+    background-size: cover;
+    opacity: 80%;
+}
+.next-trip .container .boxes .box .text{
+    bottom: 0;
+    width: 90%;
+}
+.popular-hotels{
+    height: 400px;
+}
+.popular-hotels .container .boxes .box-img-1{
+    width: 295px;
+    height: 300px;
+    background-image: url(./images/bce469239fd793bdf7c58d302491fbb847a23511.jpg);
+    background-size: cover;
+}
+.popular-hotels .container .boxes .box-img-2{
+    width: 295px;
+    height: 300px;
+    background-image: url(./images/1dc8bf3a97f234423706967327b0a8fc1d82081f.jpg);
+    background-size: cover;
+}
+.popular-hotels .container .boxes .box-img-3{
+    width: 295px;
+    height: 300px;
+    background-image: url(./images/009f1ff645eb78fa3838f074fac563e6f14e5bb1.jpg);
+    background-size: cover;
+}
+.popular-hotels .container .boxes .box-img-4{
+    width: 295px;
+    height: 300px;
+    background-image: url(./images/b287fb9d73845d0e7dc924d9299658b292218a2d.jpg);
+    background-size: cover;
+}
+.popular-thing{
+    height: 600px;
+    margin-top: 90px;
+}
+.popular-thing .container .boxes .box-1 .box-cruises .img-1{
+    width: 300px;
+    height: 240px;
+    background-image: url(./images/c6577f6fb6990653778bf4b5bb6185be28807658.png);
+    background-size: cover;
+    opacity: 80%;
+}
+.popular-thing .container .boxes .box-1 .box-museum .img-2{
+    width: 300px;
+    height: 240px;
+    background-image: url(./images/d874fc71535731c64abbcd9a3aeafdb3b159857f.png);
+    background-size: cover;
+    opacity:80%;
+}
+.popular-thing .container .boxes .box-1 .box-cruises .text{
+    bottom: 25px;
+    left: 25px;
+}
+.popular-thing .container .boxes .box-1 .box-museum .text{
+    bottom: 25px;
+    left: 25px;
+}
+.popular-thing .container .boxes .box-2 .img-3{
+    width: 410px;
+    height: 505px;
+    background-image: url(./images/f96d17e1dd67e75be22a2eabd8e6ea40e945d925.png);
+    background-size: cover;
+    opacity:80%;
+}
+.popular-thing .container .boxes .box-2 .text{
+    bottom: 25px;
+    left: 25px;
+}
+.popular-thing .container .boxes .box-3{
+    width: 470px;
+    height: 238px;
+}
+.popular-thing .container .boxes .box-3 .img-4{
+    width: 470px;
+    height: 240px;
+    background-image: url(./images/2ff26029deb39ad7a853ca8202011d562a37bc39.png);
+    background-size: cover;
+    opacity:80%;
+}
+.popular-thing .container .boxes .box-3 .text{
+    bottom: 20px;
+    left: 25px;
+}
+.popular-thing .container .boxes .box-4 .box-food{
+    width: 190px;
+    height: 240px;
+}
+.popular-thing .container .boxes .box-4 .box-food .img-5{
+    width: 190px;
+    height: 240px;
+    background-image: url(./images/72093143dfb65604c4fc304f939d1839431f63bb.png);
+    background-size: cover;
+    opacity:80%;
+}
+.popular-thing .container .boxes .box-4 .box-food .text{
+    bottom: 15px;
+    left: 25px;
+}
+
+.popular-thing .container .boxes .box-4 .box-hiking{
+    width: 250px;
+    height: 240px;
+}
+.popular-thing .container .boxes .box-4 .box-hiking .img-5{
+    width: 250px;
+    height: 240px;
+    background-image: url(./images/2e6630ff493aadfac65cd99e205fab0510486aab.png);
+    background-size: cover;
+    opacity:80%;
+}
+.popular-thing .container .boxes .box-4 .box-hiking .text{
+    bottom: 15px;
+    left: 25px;
+}
+.footprints{
+    height: 400px;
+}
+.footprints .container .boxes .box{
+    height: 400px;
+}
+.photo .container .img{
+    width: 1237px;
+    height: 310px;
+    background-image: url(./images/5af548f118977848faf9485f0bb6f22846c294d3.jpg);
+    background-size: cover;
+    opacity:80%;
+    transform: rotate(180deg);
+    overflow: hidden;
+}
+.photo .container .img-phone{
+    width: 628px;
+    height: 500px;
+    background-image: url(./images/a4bdf9f9d9947b42ad45969a7cf5911e402568fa.png);
+    background-size: cover;
+    bottom: -60px;
+    left:60px;
+    transform: rotate(-200deg);
+}
+.photo .container .box h2{
+    top: 50px;
+    width: 40%;
+    line-height: 1.8;
+    left: 25px;
+}
+.photo .container .box .btn{
+    background-color: #1576D6;
+    padding: 11px 45px;
+    font-weight: 500;
+    bottom: 70px;
+    left: 25px;
+}
+footer{
+    width: 100%;
+    height: 510px;
+}
+footer .container .content .main-logo p{
+    margin-left: 38px;
+}
+footer .container .content .links{
+    margin-top: 50px;
+    width: 20%;
+}
+footer .container .content .links ul{
+    list-style: none;
+}
+footer .container .content .links ul li{
+    margin: 20px 0;
+    
+}
+footer .container .content .links ul a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    color:#6C757D;
+}
+footer .container .content .links h3{
+    font-size: 18px;
+    margin-left: 30px;
+    width: 100%;
+}
+footer .text{
+    width: 100%;
+    height: 60px;
+    text-align: end;
+    margin: 50px auto;
+    background-color: #F6F3EF;
+}
+
+
+footer .text p{
+    padding: 20px 0;
+    right: 150px;
+    color: #6C757D;
+    font-weight: 500;
+}
+
+@media  (max-width:431px) {
+    header{
+        display: none;
+    }
+    .navv{
+        display: block;
+    }
+    .dream-vacation{
+        width: 100%;
+        border-radius: 0;
+    }
+    .dream-vacation .image{
+        border-radius: 0;
+        width: 100%;
+        background-position: 0% 50%;
+    }
+    .dream-vacation .main-logo{
+        top: 0;
+        right: 0;
+        width: 100%;
+        padding: 20px 30px;
+    }
+    .dream-vacation .main-logo h4{
+        font-size: 17px;
+        margin: auto 0;
+    }
+    .dream-vacation .main-logo .bar{
+        display: block;
+        margin-left: auto;
+    }
+    .dream-vacation .container{
+        width: 100%;
+        left: 0;
+        bottom: 0;
+    }
+    .dream-vacation .container h1{
+        font-size: 17px !important;
+        text-align: start;
+        margin-top: 230px;
+    }
+    .dream-vacation .container p{
+        font-size: 14px !important;
+        width: 100%;
+        text-align: start;
+        padding-top: 5px !important;
+    }
+    .dream-vacation .search{
+        left: 0;
+        width: 100%;
+        justify-content: center;
+        padding-right: 10px;
+        padding-top: 25px;
+        gap: 20px !important;
+
+    }
+    .dream-vacation .search .box{
+        width: 45%;
+        height: 80%;
+    }
+    .dream-vacation .search .box svg{
+        width: 20px;
+        height: 20px;
+    }
+    .dream-vacation .search .box p{
+        font-size: 10px;
+    }
+    .dream-vacation .search .btn{
+        width: 100%;
+        
+    }
+    .dream-vacation .yellow{
+        width: 90%;
+        margin: 200px auto;
+        
+    }
+    .dream-vacation .yellow p{
+        font-size: 12px;
+        width: 90%;
+    }
+    .choose-us{
+        height: 170vh;
+        margin-top: 300px;
+    }
+    .choose-us .container{
+        width: 100%;
+    }
+    .choose-us .container .boxes{
+        gap: 20px;
+        text-align: center;
+    }
+    .choose-us .container .boxes .box{
+        margin: 0 auto;
+    }
+    .choose-us .container .boxes .box svg{
+        margin-right:  50px;
+    }
+    .choose-us .container h1{
+        text-align: center;
+        width: 100%;
+    }
+    .country{
+        height: 200vh;
+    }
+    .country .container{
+        width: 100%;
+    }
+    .country .container .boxes .box{
+        margin: 0 auto;
+    }
+    .country .container h1{
+        width: 100%;
+        font-size: 22px !important;
+        text-align: center;
+    }
+    .country .container > p{
+        width: 100% !important;
+        font-size: 13px;
+        text-align: center;
+    }
+    .next-trip{
+        height: 150vh;
+    }
+    .next-trip .container{
+        width: 100%;
+    }
+    .next-trip .container h1{
+        width: 100%;
+        font-size: 22px !important;
+        text-align: center;
+    }
+    .next-trip .container .boxes{
+       width: 300px;
+       flex-direction: column;
+       gap: 15px;
+       margin: 0 auto;
+    }
+    .next-trip .container .boxes .box{
+        margin: 0 auto;
+    }
+    .next-trip .container .boxes .box .box-img-1{
+        width: 300px;
+        height: 280px;
+    }
+    .next-trip .container .boxes .box .box-img-2{
+        width: 300px;
+        height: 280px;
+    }
+    .next-trip .container .boxes .box .box-img-3{
+        width: 300px;
+        height: 280px;
+    }
+    .next-trip .container .boxes .box .text h2{
+        font-size: 16px !important;
+    }
+    .next-trip .container .boxes .box .text p{
+        font-size: 10px !important;
+        
+    }
+    .popular-hotels{
+        height: 240vh;
+    }
+    .popular-hotels h1{
+        margin-left: 45px;
+    }
+    .popular-hotels .container{
+        width: 95%;
+    }
+    .popular-hotels .container .boxes .box{
+        margin: 0 auto;
+    }
+    .popular-thing{
+        height: 160vh;
+    }
+    .popular-thing .container{
+        width: 100%;
+    }
+    .popular-thing .container a{
+        display: none;
+    }
+    .popular-thing .container .boxes{
+        width: 100%;
+    }
+    .popular-thing .container .boxes .box-1{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0 auto;
+    }
+    .popular-thing .container .boxes .box-1 .box-cruises{
+        width: 227px;
+        height: 182px;
+    }
+    .popular-thing .container .boxes .box-1 .box-cruises .img-1{
+        width: 227px;
+        height: 182px;
+    }
+    .popular-thing .container .boxes .box-1 .box-museum{
+        width: 121px;
+        height: 182px;
+        margin: auto 0 !important;
+    }
+    .popular-thing .container .boxes .box-1 .box-museum .img-2{
+        width: 121px;
+        height: 182px;
+    }
+    .popular-thing .container .boxes .box-2 {
+        width: 358px;
+        height: 296px;
+        margin: 0 auto;
+    }
+    .popular-thing .container .boxes .box-2 .img-3{
+        width: 358px;
+        height: 296px;
+    }
+    .popular-thing .container .boxes .box-3 {
+        width: 357px;
+        height: 184px;
+        margin-left: 25px;
+    }
+    .popular-thing .container .boxes .box-3 .img-4{
+        width: 358px;
+        height: 184px;
+        margin: 0 auto !important;
+    }
+    .popular-thing .container .boxes .box-4 {
+        gap: 13px !important;
+        margin-left: 24px;
+    }
+    .popular-thing .container .boxes .box-4 .box-food {
+        width: 121px;
+        height: 182px;
+    }
+    .popular-thing .container .boxes .box-4 .box-food .img-5 {
+        width: 121px;
+        height: 182px;
+    }
+    .popular-thing .container .boxes .box-4 .box-hiking {
+        width: 227px;
+        height: 182px;
+    }
+    .popular-thing .container .boxes .box-4 .box-hiking .img-5{
+        width: 227px;
+        height: 182px;
+    }
+    .footprints{
+        height: 120vh;
+    }
+    .footprints .container{
+        width: 100%;
+    }
+    .footprints .container .boxes{
+        flex-direction: column;
+    }
+    .footprints .container .boxes .box{
+        height: 170px;
+    }
+    .footprints .container .boxes .box svg{
+        width: 50px;
+        height: 50px;
+    }
+    .footprints .container h1{
+        text-align: center;
+    }
+    .footprints .container .boxes .box p{
+        font-size: 11px;
+    }
+    .photo .container{
+        width: 100%;
+    }
+    .photo .container .box{
+        width: 358px;
+        height: 212px;
+        margin: 0 auto;
+    }
+    .photo .container .box .img{
+        width: 358px;
+        height: 212px;
+    }
+    .photo .container .box .img .img-phone{
+        display: none;
+    }
+    .photo .container .box h2{
+        font-size: 18px !important;
+        font-weight: 600;
+        width: 90%;
+        left: 15px;
+    }
+    .photo .container .box .btn{
+    padding: 11px 20px;
+    bottom: 30px;
+    left: 15px;
+    }
+    footer .container{
+        width: 100%;
+    }
+    footer .container .content{
+        flex-direction: column;
+        gap: 0 !important;
+        width: 100%;
+    }
+    footer .container .content .links{
+        width: 100%;
+    }
+    footer .container .content .links ul li{
+        margin: 15px 0;
+        letter-spacing: 1px;
+    }
+    footer .text{
+        display: none;
+    }
+    .offcanvas.offcanvas-start{
+        width: 280px;
+    }
+}
